@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary==2.9.13
+pyjwt
+pwdlib[argon2]
+python-dotenv
+email_validator
+
+
+
